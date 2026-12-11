@@ -8,8 +8,8 @@ Signing up takes 2 minutes. Cancelling takes 6 pages. This skill finds the short
 
 ## Add it to Claude
 
-1. Download **`cancel-anything.skill`** from this repo.
-2. In Claude, go to **Settings → Capabilities → Skills** and upload it.
+1. Download **`cancel-anything.zip`** from this repo.
+2. In Claude, open **Customize → Skills**, click **+ → Create skill → Upload a skill**, and pick the zip. (Code execution needs to be on in Settings → Capabilities.)
 3. Ask: "Help me cancel ____" (say if you pay through the App Store or Google Play)
 
 Made by [@anshgotenks](https://instagram.com/anshgotenks).
